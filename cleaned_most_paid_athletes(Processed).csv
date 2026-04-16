@@ -1,0 +1,11 @@
+rank,name,sport,nation,earnings_(in_millions),earnings_millions,sport_std,rank_overall
+1,Floyd Mayweather Jr.,boxing,United States,915,915.0,boxing,1
+2,Cristiano Ronaldo,association football,Portugal,800,800.0,soccer,2
+3,Lionel Messi,association football,Argentina,750,750.0,soccer,3
+4,LeBron James,basketball,United States,680,680.0,basketball,4
+5,Roger Federer,tennis,Switzerland,640,640.0,tennis,5
+6,Tiger Woods,golf,United States,615,615.0,golf,6
+7,Phil Mickelson,golf,United States,480,480.0,golf,7
+8,Manny Pacquiao,boxing,Philippines,435,435.0,boxing,8
+9,Kevin Durant,basketball,United States,425,425.0,basketball,9
+10,Lewis Hamilton,auto racing,United Kingdom,400,400.0,auto racing,10
